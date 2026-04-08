@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Projects | Banteng Hitam</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="logo"></div>
+      <ul class="nav-links">
+      <li class="active">
+        <a href="index.html">Home</a>
+      </li>
+      <li>
+        <a href="Projects.html">Projects</a>
+      </li>
+    </ul>    
+    </div>
+  </nav>
+
+  <main class="project-container">
+    <header class="project-header">
+      <h1>Past 3 Years of Innovation</h1>
+      <p>A collection of our most impactful builds and achievements.</p>
+    </header>
+
+    <div class="projects-grid">
+    <a href="project1.html" style="text-decoration: none; color: inherit;">
+      <div class="project-card">
+        <div class="project-img-wrapper">
+          <img src="https://via.placeholder.com/600x400" alt="Project 1">
+          <div class="project-overlay"><span>View Project</span></div>
+        </div>
+        <div class="project-info">
+          <span class="year">2024</span>
+          <h3>Project Alpha</h3>
+          <p>Innovation</p>
+        </div>
+      </div>
+    </a>
+
+    <div class="projects-grid">
+    <a href="project1.html" style="text-decoration: none; color: inherit;">
+      <div class="project-card">
+        <div class="project-img-wrapper">
+          <img src="https://via.placeholder.com/600x400" alt="Project 1">
+          <div class="project-overlay"><span>View Project</span></div>
+        </div>
+        <div class="project-info">
+          <span class="year">2024</span>
+          <h3>Project Alpha</h3>
+          <p>Innovation</p>
+        </div>
+      </div>
+    </a>
+  
+    </div>
+  
+    </div>
+  
+    </div>
+
+      
+      </div>
+  </main>
+
+  <div id="projectDetailOverlay" class="detail-overlay" onclick="hideProjectDetails()">
+  <div class="detail-content" onclick="event.stopPropagation()">
+    <button class="close-btn" onclick="hideProjectDetails()">✕</button>
+    <div id="detailDynamicContent">
+      </div>
+  </div>
+</div>
+
+  <script src="projects.js"></script>
+</body>
+</html>
